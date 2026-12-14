@@ -1,5 +1,7 @@
 # UAS PBO — Aplikasi Gabungan (Flutter)
 
+Disusun dan dikerjakan oleh: **Bunga Pratisha** & **Julianto Baharu T. S.**
+
 Login Firebase → Menu Utama dengan 3 tombol:
 
 | Menu | Isi | Sumber |
@@ -10,6 +12,10 @@ Login Firebase → Menu Utama dengan 3 tombol:
 
 Setiap modul punya tombol panah kembali (kiri atas) menuju Menu Utama.
 Hanya ada satu login, yaitu sebelum masuk aplikasi.
+
+## Penyusun
+* **Bunga Pratisha**
+* **Julianto Baharu T. S.**
 
 ## Cara menjalankan
 

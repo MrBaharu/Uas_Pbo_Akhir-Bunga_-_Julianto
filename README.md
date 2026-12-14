@@ -1,6 +1,6 @@
 # UAS PBO — Aplikasi Gabungan (Flutter)
 
-Disusun dan dikerjakan oleh: **Bunga Pratisha** & **Julianto Baharu T. S.**
+Disusun dan dikerjakan oleh: Bunga Pratisha & Julianto Baharu T. S.
 
 Login Firebase → Menu Utama dengan 3 tombol:
 
